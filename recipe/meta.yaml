@@ -1,5 +1,5 @@
 {% set name = "dataframe-timeseries-mon" %}
-{% set version = "1.0.3" %}
+{% set version = "2.0.0" %}
 
 package:
   name: {{ name }}
@@ -21,7 +21,7 @@ requirements:
     - setuptools >=77.0.3
   run:
     - python >={{ python_min }}
-    - pandas >=2.0
+    - pandas >=2.2.2
 
 test:
   imports:
@@ -33,12 +33,10 @@ test:
     - tests/test_release.py
   commands:
     - pip check
-    - >-
-      python -m pytest -q tests/test_window.py tests/test_release.py
-      --deselect=tests/test_release.py::test_unpacked_imports
+    - python -m pytest -q tests/test_window.py tests/test_release.py
   requires:
     - python {{ python_min }}
-    - pandas >=2.0
+    - pandas >=2.2.2
     - pip
     - pytest
 
