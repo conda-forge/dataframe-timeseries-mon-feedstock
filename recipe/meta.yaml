@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/dataframe_timeseries_mon-{{ version }}.tar.gz
-  sha256: 8b63f556270b42c3b0eec680841962dd4478aa9c1eddd0a2d8f8fc4a70258a4a
+  sha256: 99a4974b76626d05f5824a9b8745b0fe7a10ee83d8fe91dd5830d2fea0e02f46
 
 build:
   noarch: python
